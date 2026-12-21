@@ -74,19 +74,3 @@ int main()
         cout<<"............................."<<endl;
     }
 }
-
-
-// #include <bits/stdc++.h>
-// using namespace std;
-
-// int main() {
-//     cout << "\033[31mThis is Red Color\033[0m" << endl;
-
-//     cout << "\033[32mThis is Green Color\033[0m" << endl;
-
-//     cout << "\033[33mThis is Yellow Color\033[0m" << endl;
-
-//     cout << "\033[34mThis is Blue Color\033[0m" << endl;
-
-//     return 0;
-// }
