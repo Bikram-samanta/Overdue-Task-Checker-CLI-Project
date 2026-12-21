@@ -1,0 +1,51 @@
+Task,DueDate
+Complete DSA assignment,2026-12-10
+Submit college project,2026-12-18
+Prepare for viva,2026-12-20
+Complete Python practice,2026-12-05
+Solve LeetCode problems,2026-12-12
+Complete C programming lab,2026-12-15
+Prepare DBMS notes,2026-12-17
+Submit mathematics assignment,2026-12-08
+Practice binary search,2026-12-22
+Complete operating system project,2026-12-25
+Revise data structures,2026-12-14
+Prepare computer networks notes,2026-12-19
+Submit internship application,2026-12-16
+Update resume,2026-12-21
+Complete HTML and CSS project,2026-12-11
+Practice SQL queries,2026-12-07
+Prepare digital electronics assignment,2026-12-18
+Complete stack and queue programs,2026-12-13
+Study object oriented programming,2026-12-23
+Submit college fees receipt,2026-12-09
+Complete Java programming practice,2026-12-26
+Prepare software engineering notes,2026-12-06
+Solve Codeforces problems,2026-12-18
+Complete linked list implementation,2026-12-16
+Prepare semester examination notes,2026-12-28
+Submit mini project report,2026-12-04
+Practice recursion problems,2026-12-24
+Complete computer organization assignment,2026-12-15
+Revise C++ STL concepts,2026-12-17
+Prepare mathematics practical,2026-12-18
+Complete sorting algorithms,2026-12-02
+Study operating system scheduling,2026-12-27
+Submit scholarship documents,2026-12-13
+Practice competitive programming,2026-12-29
+Complete file handling assignment,2026-12-11
+Prepare database management practical,2026-12-18
+Update GitHub repositories,2026-12-30
+Complete HTML forms project,2026-12-03
+Revise pointers and arrays,2026-12-14
+Prepare interview questions,2026-12-31
+Complete computer networks lab,2026-12-16
+Solve graph theory problems,2026-12-22
+Submit English assignment,2026-12-18
+Practice exception handling,2026-12-09
+Complete college attendance report,2026-12-01
+Prepare Python mini project,2026-12-26
+Revise digital logic gates,2026-12-12
+Complete merge sort program,2026-12-20
+Submit project presentation,2026-12-17
+Prepare final semester timetable,2026-12-25
