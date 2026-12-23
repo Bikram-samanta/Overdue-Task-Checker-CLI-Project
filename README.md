@@ -1,6 +1,5 @@
 # Overdue-Task-Checker-CLI-Project
 
-# Overdue Task Checker CLI
 
 ## 📌 About the Project
 
